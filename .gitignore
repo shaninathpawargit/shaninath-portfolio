@@ -1,0 +1,28 @@
+# Ignore node_modules
+/node_modules
+
+# Ignore dist folder
+/dist
+
+# Ignore VSCode settings
+.vscode
+
+# Ignore IntelliJ settings
+.idea
+*.iml
+out
+
+# Ignore Log files
+logs
+*.log
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
+*.orig
+
+# Ignore NPM debug logs
+npm-debug.log
+
+# Ignore Vue CLI build artifacts
+/public/build
